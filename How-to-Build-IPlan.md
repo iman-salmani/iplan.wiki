@@ -1,4 +1,3 @@
-# How to Build IPlan
 This page explained how to build IPlan in different ways.
 
 ## Gnome Builder
